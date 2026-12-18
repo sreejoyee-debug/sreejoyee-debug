@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · sreejoyee-debug</sub></p>
 <h1>Sreejoyee Saha</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Python Developer</h2>
 <p>Building, learning &amp; debugging my way into tech.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
