@@ -1,25 +1,115 @@
-<h2>Hey there👋,<br>
-I'm <strong>Sreejoyee Saha</strong></h2>
+<div align="center">
 
-🌸 About Me:
-- 🌱 Ask me about Web Development Projects or Python Projects
-- 💻 I love exploring and traveling
-- 🎨 Passionate about singing and drawing, with a keen interest in learning new things.
-- 🚀 I’m working on building creative and interactive web projects
-- 🎯 Goal: To secure a role in a top tech company and keep growing every day!
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · sreejoyee-debug</sub></p>
+<h1>Sreejoyee Saha</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building, learning &amp; debugging my way into tech.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-### 🛠️ Tech Stack
-![HTML](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+<p><a href="https://github.com/sreejoyee-debug">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/198180655?v=4" width="180" alt="Sreejoyee Saha GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
- 🔗 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreejoyee-saha-b91003395?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white)](mailto:your-sahasreejoyee@gmail.com)
+<h2>What teams can evaluate quickly</h2>
 
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>104 contributions · 38 active days</p></td>
+</tr>
+</table>
 
+<p><sub>Building, learning &amp; debugging my way into tech.</sub></p>
 
-⭐ Keep learning, keep creating!
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>104</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sreejoyee-debug"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Sreejoyee Saha GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&repos=sreejoyee-debug%2FAural%2Csreejoyee-debug%2FMindora%2Csreejoyee-debug%2Fsupport-agent-openenv%2Csreejoyee-debug%2FIntroduction-to-AI&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&repos=sreejoyee-debug%2FAural%2Csreejoyee-debug%2FMindora%2Csreejoyee-debug%2Fsupport-agent-openenv%2Csreejoyee-debug%2FIntroduction-to-AI&v=recruiter-projects-1&mode=dark" width="100%" alt="Sreejoyee Saha selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/sreejoyee-debug/Aural">Aural</a></h3>
+<p>An AI-powered music platform where moods become playlists, colors become melodies, conversations become discoveries, and every listen becomes an exper</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/sreejoyee-debug/Aural">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/sreejoyee-debug/Mindora">Mindora</a></h3><p>Mindora is a Machine Learning (ML) project designed to predict mental health scores using a trained ML model. It integrates FastAPI, Uvicorn, Pydantic</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sreejoyee-debug/support-agent-openenv">support-agent-openenv</a></h3><p>SupportAgent OpenEnv is a realistic customer support simulation for training AI agents. It includes tools like knowledge-base search, user lookup, and</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sreejoyee-debug/Introduction-to-AI">Introduction-to-AI</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Sreejoyee Saha technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>88% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sreejoyee-debug&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F198180655%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Sreejoyee Saha contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/sreejoyee-debug">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Sreejoyee Saha · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sreejoyee-debug">GitSkins</a></sub></p>
